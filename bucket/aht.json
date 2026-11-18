@@ -1,16 +1,16 @@
 {
-    "version": "0.17.0",
+    "version": "0.17.1",
     "description": "Keeps AI coding agents' per-project histories tethered to their folders",
     "homepage": "https://github.com/havurgiray/agent-history-tether",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.0/aht-0.17.0-windows-x64.zip",
-            "hash": "b64c6a6d8add1d49a576bd54decae14cfeeadb53837be093afee7a8b162c1787"
+            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.1/aht-0.17.1-windows-x64.zip",
+            "hash": "80e4a89d7baf7ff832695343d3a42e0720cd570429ea6e3ae28f28b7cd235c6a"
         },
         "arm64": {
-            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.0/aht-0.17.0-windows-arm64.zip",
-            "hash": "5ad18789ba82a2ad957018f1d4a2c3914dabb95132d7131285a2ae204d1c1c76"
+            "url": "https://github.com/havurgiray/agent-history-tether/releases/download/v0.17.1/aht-0.17.1-windows-arm64.zip",
+            "hash": "b1a8357394f08fcc5f8e72d9b5d3685fb88182d91c6954c4003c1b9adb5fee80"
         }
     },
     "bin": [
